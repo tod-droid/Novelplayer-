@@ -1,0 +1,179 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+    min-height: 100vh;
+
+    /* Background website */
+    background:
+    linear-gradient(rgba(10, 5, 20, 0.82),
+                    rgba(10, 5, 20, 0.90)),
+    url("image/background.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+    background: rgba(30, 15, 50, 0.85);
+    border-bottom: 2px solid #a66cff;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #d5a8ff;
+}
+
+header p {
+    margin-top: 8px;
+    color: #ddd;
+}
+
+.search {
+    text-align: center;
+    margin: 25px 10px;
+}
+
+.search input {
+    width: 85%;
+    max-width: 450px;
+    padding: 13px;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+    font-size: 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px;
+}
+
+button {
+    background: #8051c9;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #b47aff;
+    transform: scale(1.05);
+}
+
+.judul {
+    text-align: center;
+    margin: 30px 0;
+    color: #e0bdff;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(170px, 1fr)
+    );
+    gap: 22px;
+    padding: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.novel {
+    background: rgba(35, 25, 55, 0.90);
+    border: 1px solid rgba(190, 140, 255, 0.4);
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 18px;
+    transition: 0.3s;
+}
+
+.novel:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 5px 25px #a66cff55;
+}
+
+.novel img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.novel h3 {
+    margin: 13px 5px;
+    color: #e1c6ff;
+}
+
+.novel p {
+    color: #ccc;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.reader {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    background: rgba(30, 20, 45, 0.95);
+    border-radius: 15px;
+    line-height: 1.8;
+}
+
+.reader h2 {
+    color: #d5a8ff;
+    margin: 20px 0;
+}
+
+.reader h3 {
+    color: #c49aff;
+    margin-bottom: 15px;
+}
+
+.reader p {
+    text-align: justify;
+    white-space: pre-line;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    background: rgba(20, 10, 35, 0.9);
+    color: #ccc;
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .novel img {
+        height: 190px;
+    }
+
+    .reader {
+        margin: 15px;
+        padding: 18px;
+    }
+}

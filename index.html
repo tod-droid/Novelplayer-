@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovelVerse - Dunia Novel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>📚 NovelVerse</h1>
+    <p>Dunia cerita tanpa batas</p>
+</header>
+
+<div class="search">
+    <input type="text" id="cari"
+    placeholder="Cari judul novel..."
+    oninput="cariNovel()">
+</div>
+
+<nav>
+    <button onclick="filterNovel('Semua')">Semua</button>
+    <button onclick="filterNovel('Romantis')">Romantis</button>
+    <button onclick="filterNovel('Fantasi')">Fantasi</button>
+    <button onclick="filterNovel('Petualangan')">Petualangan</button>
+</nav>
+
+<h2 class="judul">✨ Novel Populer</h2>
+
+<div class="container" id="daftarNovel">
+
+    <div class="novel" data-kategori="Fantasi">
+        <img src="image/kesatria.jpg" alt="Sampul Kesatria dan Naga">
+        <h3>Kesatria dan Naga</h3>
+        <p>Fantasi • 12 Bab</p>
+        <button onclick="bacaNovel(0)">Baca Novel</button>
+    </div>
+
+    <div class="novel" data-kategori="Romantis">
+        <img src="image/cinta.jpeg" alt="Sampul Cinta Pertama">
+        <h3>Cinta Pertama</h3>
+        <p>Romantis • 8 Bab</p>
+        <button onclick="bacaNovel(1)">Baca Novel</button>
+    </div>
+
+    <div class="novel" data-kategori="Petualangan">
+        <img src="image/petualangan.jpg" alt="Sampul Petualangan Dunia">
+        <h3>Petualangan Dunia</h3>
+        <p>Petualangan • 15 Bab</p>
+        <button onclick="bacaNovel(2)">Baca Novel</button>
+    </div>
+
+</div>
+
+<section id="halamanBaca" class="reader" style="display:none">
+    <button onclick="kembali()">⬅ Kembali</button>
+    <h2 id="judulBaca"></h2>
+    <h3 id="babBaca"></h3>
+<h4 id="infoPart"></h4>
+<p id="isiBaca"></p>
+      <button onclick="babSelanjutnya()">Bab Selanjutnya ➜</button>
+</section>
+
+<footer>
+    <p>© 2026 NovelVerse | Website Novel</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
